@@ -41,6 +41,7 @@ class Character:
         if keys[pygame.K_DOWN]: dy = 1; self.direction = 'down'
         if keys[pygame.K_LEFT]: dx = -1; self.direction = 'left'
         if keys[pygame.K_RIGHT]: dx = 1; self.direction = 'right'
+       # if kays[pygame.k_]
         
         if(dx !=0 and dy !=0):
             inv = 1 / math.sqrt(2)  
